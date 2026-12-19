@@ -1,0 +1,2 @@
+# Smart Ecommerce System
+SmartCart Segmentation System is an unsupervised Machine Learning project designed to identify distinct customer segments using retail shopping data. By analyzing features such as income, spending score, purchase frequency, and demographic attributes, the system clusters shoppers into actionable groups—enabling businesses to personalize marketing campaigns, improve customer retention, and optimize product recommendations.
